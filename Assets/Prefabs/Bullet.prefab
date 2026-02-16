@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1140845965000135290}
   - component: {fileID: 435122909736860156}
   - component: {fileID: -2289417390435838414}
+  - component: {fileID: -6109955015758121341}
   m_Layer: 0
   m_Name: Bullet
   m_TagString: Untagged
@@ -171,3 +172,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
   lifetime: 2
   speed: 20
+--- !u!114 &-6109955015758121341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18385473086207570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70dc85a3ce3a13642a76e81a07d9b180, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BulletDamageOnContact
+  Amount: 100
